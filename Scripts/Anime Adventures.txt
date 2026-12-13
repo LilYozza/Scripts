@@ -1,8 +1,8 @@
 --loadstring(game:HttpGet("https://mythios.online/api/freemium"))()
 --BARRAGE-LPOS3Z
 --loadstring(game:HttpGet("https://barrage.cc/loader"))()
-loadstring(game:HttpGet("https://raw.githubusercontent.com/bobloscript/robscript/main/AnimeAdventures"))()
---loadstring(game:HttpGet("https://raw.githubusercontent.com/zovlanee/Bigfroot/refs/heads/main/AnimeAdventure/script.lua"))()
+--loadstring(game:HttpGet("https://raw.githubusercontent.com/bobloscript/robscript/main/AnimeAdventures"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/zovlanee/Bigfroot/refs/heads/main/AnimeAdventure/script.lua"))()
 
 --MAIN
 --place = 8304191830
